@@ -1,0 +1,15 @@
+{
+  "name": "claude-hook-notifier-fix",
+  "owner": {
+    "name": "User",
+    "url": "https://example.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-hook-notifier-fix",
+      "source": "./",
+      "description": "Claude Code Windows推送通知Hook修复工具 - 当用户提到hook不工作、推送不出来、通知没收到等问题时自动触发。提供问题诊断步骤、修复脚本和配置说明，快速恢复Windows通知推送功能。",
+      "version": "1.0.0"
+    }
+  ]
+}

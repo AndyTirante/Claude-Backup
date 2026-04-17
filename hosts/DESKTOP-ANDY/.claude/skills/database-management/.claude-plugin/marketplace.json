@@ -1,0 +1,15 @@
+{
+  "name": "database-management",
+  "owner": {
+    "name": "User",
+    "url": "https://example.com"
+  },
+  "plugins": [
+    {
+      "name": "database-management",
+      "source": "./",
+      "description": "数据库管理 - 期货期权数据系统。用于管理 Quant_Data_Base.db 和 position_data.db 数据库，查询数据库结构、表信息、字段说明、数据覆盖情况、可用指标、具体数据日期和记录统计。",
+      "version": "1.0.0"
+    }
+  ]
+}

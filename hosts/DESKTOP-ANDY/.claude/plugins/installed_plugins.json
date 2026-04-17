@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "plugins": {
+    "claude-code-builder@claude-code-builder": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\claude-code-builder",
+        "version": "1.0.0",
+        "installedAt": "2026-04-16T06:44:23.000Z",
+        "lastUpdated": "2026-04-16T06:44:23.000Z",
+        "gitCommitSha": "85375792c7cac084966e9058a204b94e4f0a638d"
+      }
+    ],
+    "option-strategy-analyst@user": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\user-plugins\\option-strategy-analyst",
+        "version": "1.0.0",
+        "installedAt": "2026-03-26T06:30:00.000Z",
+        "lastUpdated": "2026-03-26T06:30:00.000Z"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\cache\\claude-plugins-official\\skill-creator\\43dc015d1861",
+        "version": "43dc015d1861",
+        "installedAt": "2026-03-26T06:21:33.779Z",
+        "lastUpdated": "2026-04-16T06:48:35.233Z",
+        "gitCommitSha": "d53f6ca4cdb000c671dfdc1c181b021e97c25505"
+      }
+    ],
+    "planning-with-files@planning-with-files": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\cache\\planning-with-files\\planning-with-files\\2.23.0",
+        "version": "2.23.0",
+        "installedAt": "2026-04-03T04:29:26.440Z",
+        "lastUpdated": "2026-04-11T03:11:43.522Z",
+        "gitCommitSha": "d39468ba9ca671b0303a49800bdbe284fd21bf4c"
+      }
+    ],
+    "ralph-loop@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\cache\\claude-plugins-official\\ralph-loop\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-03T04:36:53.235Z",
+        "lastUpdated": "2026-04-11T03:11:43.522Z",
+        "gitCommitSha": "43dc015d1861e19b0fbfe365c43f8bf991a93a61"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\andys\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\43dc015d1861",
+        "version": "43dc015d1861",
+        "installedAt": "2026-04-11T11:32:04.534Z",
+        "lastUpdated": "2026-04-16T06:48:35.233Z",
+        "gitCommitSha": "43dc015d1861e19b0fbfe365c43f8bf991a93a61"
+      }
+    ]
+  }
+}

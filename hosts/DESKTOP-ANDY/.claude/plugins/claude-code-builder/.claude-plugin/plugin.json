@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-builder",
+  "version": "1.0.0",
+  "description": "Create skills, subagents, hooks, commands, and plugins for Claude Code",
+  "author": {
+    "name": "Alexander Opalic",
+    "url": "https://github.com/alexanderop/claude-code-builder"
+  },
+  "repository": "https://github.com/alexanderop/claude-code-builder",
+  "license": "MIT"
+}

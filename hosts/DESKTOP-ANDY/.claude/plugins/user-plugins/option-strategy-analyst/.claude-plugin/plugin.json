@@ -1,0 +1,16 @@
+{
+  "name": "option-strategy-analyst",
+  "description": "期权策略分析与盈亏测算skill - 支持数据库对接和策略计算",
+  "version": "1.0.0",
+  "author": {
+    "name": "User",
+    "email": "user@example.com"
+  },
+  "keywords": ["期权", "策略", "P&L", "盈亏", "期权策略"],
+  "hooks": {},
+  "skills": {
+    "option-strategy-analyst": {
+      "path": "./skills/option-strategy-analyst"
+    }
+  }
+}

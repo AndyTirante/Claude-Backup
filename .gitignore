@@ -1,0 +1,23 @@
+# 忽略敏感文件和临时文件
+*.log
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+node_modules/
+
+# 忽略 Token 文件
+*token*
+*secret*
+*password*
+*.key
+*.pem
+credentials.json
+
+# 忽略下载的 npm/npx 包
+.npx/
+
+# 忽略压缩包
+*.zip
+*.tar.gz
+*.rar
